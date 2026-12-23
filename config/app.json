@@ -1,0 +1,9 @@
+{
+  "project_id": "RKM-PRJ-LVE",
+  "slug": "ledgervault-engine",
+  "name": "LedgerVault SHA-256 Immutable Audit & Cryptographic Ledger",
+  "port": 8104,
+  "algorithm": "SHA-256 Merkle/Chain",
+  "currency": "KSHS",
+  "status": "ACTIVE"
+}

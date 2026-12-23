@@ -1,4 +1,4 @@
 Project_ID,Project_Name,Phase,Task,Estimated_Kshs,Actual_Kshs,Variance_Kshs,Status
-RKM-PRJ-004,ledgervault-engine,Phase 1: Scaffolding,FHS Structure & Git Init,13000,13000,0,Completed
-RKM-PRJ-004,ledgervault-engine,Phase 2: Core Build,Primary Logic & Data Engine,32500,17000,15500,Planned
-RKM-PRJ-004,ledgervault-engine,Phase 3: UI & Audit,Frontend & ODP Audit Spec,19500,0,19500,Planned
+RKM-PRJ-LVE,ledgervault-engine,Phase 1: Scaffolding,FHS Tree & Immutable Block SQLite Schema,13000,13000,0,Completed
+RKM-PRJ-LVE,ledgervault-engine,Phase 2: Crypto Engine,SHA-256 Hash-Chaining & Verification Engine,32500,32500,0,Completed
+RKM-PRJ-LVE,ledgervault-engine,Phase 3: ERP Audit Seal,Live COA/Meter Snapshot Sealing & Proof Export,19500,19500,0,Completed
