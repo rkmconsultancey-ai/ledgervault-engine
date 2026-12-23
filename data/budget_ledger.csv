@@ -1,0 +1,4 @@
+Project_ID,Project_Name,Phase,Task,Estimated_Kshs,Actual_Kshs,Variance_Kshs,Status
+RKM-PRJ-004,ledgervault-engine,Phase 1: Scaffolding,FHS Structure & Git Init,13000,13000,0,Completed
+RKM-PRJ-004,ledgervault-engine,Phase 2: Core Build,Primary Logic & Data Engine,32500,17000,15500,Planned
+RKM-PRJ-004,ledgervault-engine,Phase 3: UI & Audit,Frontend & ODP Audit Spec,19500,0,19500,Planned
